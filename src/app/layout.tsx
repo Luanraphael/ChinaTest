@@ -4,9 +4,9 @@ import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "150份现成中文教案",
+  title: "150份现成的中文教案，下载后今天就能在课堂上使用！",
   description:
-    "150份现成的中文教案，专为想要加速学生学习的老师而设：每节课都包含教学目标、时间分配、词汇、互动活动和评估。",
+    "150份现成的中文教案，下载后今天就能在课堂上使用！每节课都包含教学目标、时间分配、词汇、互动活动和评估。",
 };
 
 export const viewport: Viewport = {

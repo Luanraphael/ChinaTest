@@ -24,7 +24,7 @@ const display = "font-display";
 /* Conteúdo                                                            */
 /* ------------------------------------------------------------------ */
 
-const KIT = "150份现成中文教案";
+const KIT = "150份现成的中文教案，下载后今天就能在课堂上使用！";
 
 const HERO_BULLETS = [
   "终身访问",
@@ -33,7 +33,7 @@ const HERO_BULLETS = [
 ];
 
 const INCLUDES_TOP = [
-  "150份现成可用的中文教案",
+  "150份现成的中文教案，下载后今天就能在课堂上使用！",
   "每节课都有清晰的教学目标",
   "每个教学环节的时间分配",
   "每个主题的词汇与句型",
@@ -151,7 +151,7 @@ const FOR_WHOM = [
 
 const OFFER_ITEMS = [
   "所有可打印、可直接在课堂使用的资料。",
-  "150份现成可用的中文教案",
+  "150份现成的中文教案，下载后今天就能在课堂上使用！",
   "每节课包含教学目标、时间分配、词汇、活动与评估",
   "赠品01：100个5分钟课堂破冰与热身小游戏",
   "赠品02：高清拼音与笔顺记忆闪卡合集",
@@ -341,14 +341,14 @@ export default function PlanosChinesPage() {
         <BlueSlab className="pt-8! sm:pt-12!">
           <Container className="flex flex-col items-center text-center">
             <h1 className={`${display} px-2 text-[30px] font-extrabold leading-[1.18] tracking-tight sm:text-5xl md:text-6xl`}>
-              <Mark>150份现成的中文教案</Mark>，专为想要<Mark>加速学生学习</Mark>的老师而设。
+              <Mark>150份现成的中文教案</Mark>，下载后<Mark>今天就能在课堂上使用！</Mark>
             </h1>
 
             <Image
               src={`${IMG}/planos-principal.webp`}
               alt={KIT}
-              width={1020}
-              height={711}
+              width={1019}
+              height={709}
               priority
               className="mx-auto mt-7 w-full"
             />
@@ -370,7 +370,7 @@ export default function PlanosChinesPage() {
         <LightSection>
           <Container>
             <h2 className={`${display} text-center text-3xl font-black leading-[1.1] tracking-tight text-ink sm:text-4xl md:text-5xl`}>
-              <span className="text-love-500">{KIT}</span>包含哪些内容？
+              <span className="text-love-500">《{KIT}》</span>包含哪些内容？
             </h2>
 
             <CheckList items={INCLUDES_TOP} className="mt-10" />
@@ -378,8 +378,8 @@ export default function PlanosChinesPage() {
             <Image
               src={`${IMG}/planos-principal.webp`}
               alt={`${KIT}资料`}
-              width={1020}
-              height={711}
+              width={1019}
+              height={709}
               className="mt-8 w-full"
             />
 
@@ -409,14 +409,14 @@ export default function PlanosChinesPage() {
         <BlueSlab id="conteudo">
           <Container>
             <SectionTitle onBlue>
-              购买<Mark>{KIT}</Mark>，你将获得：
+              购买<Mark>《{KIT}》</Mark>，你将获得：
             </SectionTitle>
 
             <article className="clay-red-card mt-10 flex flex-col gap-5 rounded-[32px] p-4 sm:p-8">
               <h3 className={`${display} px-2 text-center text-2xl font-extrabold leading-tight text-white`}>
                 150节完整课程，拿来就能用
               </h3>
-              <Image src={`${IMG}/planos-principal.webp`} alt={KIT} width={1020} height={711} className="w-full" />
+              <Image src={`${IMG}/planos-principal.webp`} alt={KIT} width={1019} height={709} className="w-full" />
             </article>
 
             <h3 className={`${display} mt-12 text-center text-2xl font-extrabold leading-tight text-white sm:text-3xl`}>
@@ -520,14 +520,14 @@ export default function PlanosChinesPage() {
         <BlueSlab>
           <Container>
             <SectionTitle onBlue>
-              为什么<Mark>{KIT}</Mark>能改变你的课堂？
+              为什么<Mark>《{KIT}》</Mark>能改变你的课堂？
             </SectionTitle>
 
             <Image
               src={`${IMG}/planos-principal.webp`}
               alt={`${KIT}资料`}
-              width={1020}
-              height={711}
+              width={1019}
+              height={709}
               className="mt-8 w-full"
             />
 
@@ -576,8 +576,8 @@ export default function PlanosChinesPage() {
                   <Image
                     src={`${IMG}/planos-principal.webp`}
                     alt={KIT}
-                    width={1020}
-                    height={711}
+                    width={1019}
+                    height={709}
                     className="mt-8 w-full"
                   />
 
@@ -659,7 +659,7 @@ export default function PlanosChinesPage() {
               <strong>我们可以帮助更多老师教得更好、更轻松</strong> ✨
               <br />
               <br />
-              今天，我们把这些资料整合在一起：<strong>150份现成的教案</strong>
+              今天，我们把这些资料整合在一起：<strong>《150份现成的中文教案，下载后今天就能在课堂上使用！》</strong>
               ，再加上让课堂更生动、更直观、更有激励作用的教学资源。
               <br />
               <br />
